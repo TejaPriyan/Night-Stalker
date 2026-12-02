@@ -1,0 +1,33 @@
+# Robots & AI Search Crawler Policy for VX-99 Nightstalker
+User-agent: *
+Allow: /
+
+# Explicitly allow major search engines & AI generative/answer crawlers (SEO / GEO / AEO)
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+Sitemap: https://tejapriyan.github.io/Night-Stalker/sitemap.xml
+# AI / LLM discovery documents:
+# https://tejapriyan.github.io/Night-Stalker/llms.txt
+# https://tejapriyan.github.io/Night-Stalker/llms-full.txt

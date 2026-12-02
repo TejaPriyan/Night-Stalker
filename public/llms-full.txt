@@ -1,0 +1,63 @@
+# VX-99 Nightstalker — Complete Technical & Gameplay Reference (GEO / AEO)
+
+## Product Summary
+- **Name**: VX-99 Nightstalker
+- **Type**: Free-to-play 3D WebGL browser flight combat and aerial pursuit game
+- **Architecture**: React 18, Vite 6, Three.js (WebGLRenderer + EffectComposer + UnrealBloomPass), procedural Canvas PBR textures, Web Audio API synthesizer
+- **Play Mode**: Solo single-player, instant browser launch, local persistence (`localStorage`)
+
+## Modified Aircraft Specifications
+| Aircraft | Role | Primary Weapon | Key Strengths |
+| --- | --- | --- | --- |
+| F-44 Razorwing | VTOL Pursuit Fighter | Twin 25mm Vulcan Cannons | Highest speed (100), highest agility (98), 130 max Nitro |
+| VX-99 Nightstalker | Stealth Attack Gunship | M230-X 30mm Rotary | Balanced armor (80), agility (85), 56 Hydra rockets |
+| A-12 Titan Heavy | Armored Assault Warship | 40mm Heavy Autocannon | Highest armor (100, +45% HP), 6-rocket salvos, AoE cannon |
+| X-09 Phantom | Experimental Railgun Striker | EM-90 Plasma Railgun | Highest firepower (100), 390 m/s plasma rail bolts, high speed (94) |
+
+## Liveries (Procedural PBR Canvas Maps)
+1. Stealth Hex (`BLK-01`)
+2. Crimson Viper (`RED-09`)
+3. Obsidian Gold (`LUX-88`)
+4. Desert Ops (`SND-04`)
+5. Arctic Digi (`ICE-07`)
+6. Cyber Chrome (`TIT-99`)
+
+## Difficulty Tiers
+- **Cadet**: 135 base HP, 1.0x score, strong aim assist, slow hull regen.
+- **Veteran (Default)**: 110 base HP, 1.4x score, aggressive jets & drones, zero passive regen.
+- **Ace**: 95 base HP, 1.9x score, faster/deadlier enemies, tight aim assist.
+- **Nightmare**: 80 base HP, 2.6x score, hyper-aggressive swarms and tight pursuit timers.
+
+## Controls (Pursuit Arcade Preset)
+- `W / S` or `Up / Down`: High-speed thrust / airbrake reverse
+- `A / D` or `Left / Right`: Bank & strafe left / right
+- `E / Q` or `PageUp / Ctrl`: Climb (up to 240m) / dive
+- `SHIFT`: Nitro Afterburner boost + Sonic Boom + 3D Speed Lines
+- `X`: 360-degree Barrel-Roll evade dash (dodges missiles)
+- `Z`: 360-degree EMP Shockwave dome (vaporizes nearby missiles & drones, stuns hostiles)
+- `Mouse`: Aim 3D reticle + smooth aerial turning (`V` toggles pointer lock)
+- `Hold Left Click` / `1`: Auto-fire primary cannon/railgun
+- `Right Click` / `2`: Hydra 70 AoE rocket salvo
+- `Space` / `Middle Click` / `3`: High-G homing seeker missile
+- `F`: Deploy IR thermal flare decoys
+- `T`: Toggle AI Auto-Play tactical autopilot (autonomous flight, chasing, missile evasion, EMP defense & orb recovery)
+- `N`: Toggle FLIR thermal night vision
+- `C`: Cycle camera (Chase / Cockpit / Orbit Inspect)
+- `M`: Toggle 138 BPM combat synth soundtrack
+- `B`: Cycle weather (Clear / Rain / Storm / Fog)
+- `Esc` / `P`: Pause menu & live aircraft/settings switcher
+
+## Enemies & Threats
+- **SU-57 Phantom Jet / Ace Bandit**: High-speed fleeing & dogfighting jet with twin afterburners and air-to-air missiles.
+- **Wasp Kamikaze Swarm Drone**: Fast hunter-killer drone that chases the player and detonates near the hull.
+- **KA-90 Viper Gunship**: High-altitude flanking attack helicopter.
+- **SA-15 SAM Battery**: Surface-to-air homing missile launcher triggering RWR cockpit alarms.
+- **T3 Flak Tank & Supply Convoy**: Ground armored vehicles; destroyed convoys drop floating green Repair & Nitro Supply Orbs.
+- **Leviathan Sky Fortress**: Multi-phase aerial dreadnought boss that activates an overdrive shield and scrambles jet/drone reinforcements below 50% HP.
+
+## Core Combat Assistance Features
+- **Predictive Lead Aim Diamond**: Projects exact target intercept point ahead of speeding jets.
+- **Off-Screen Directional Chase Arrow**: Points along the HUD perimeter toward fleeing or flanking locked hostiles.
+- **Heading-Rotated Long-Range Radar**: Always orients forward (`FWD`) up for immediate spatial awareness.
+- **Aerial Sky Boost Rings**: Flying through glowing rings grants +48% Nitro and an instant Mach surge.
+- **Base Pad & CVN-78 Carrier Deck Repair Zones**: Hovering low over either deck repairs hull and reloads ordnance.

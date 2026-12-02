@@ -1,0 +1,24 @@
+# VX-99 Nightstalker
+
+> Free, instant-play 3D WebGL solo aerial pursuit and stealth gunship combat web game built with React, Vite, Three.js, and Web Audio synthesis.
+
+## Overview
+VX-99 Nightstalker runs directly in modern desktop browsers with zero downloads or sign-in. Players customize one of four modified 3D combat aircraft and six stealth liveries in an interactive 3D Hangar, then click **PLAY NOW** to launch into high-altitude 1500m × 1500m airspace featuring volumetric clouds (up to 240m ceiling), destructible high-rise skyscrapers, an aircraft carrier, and aerial Nitro boost rings.
+
+## Playable Modified Aircraft
+- **F-44 Razorwing** (VTOL Pursuit Fighter): Forward-swept wings, ducted lift fans, canted V-tails, Twin 25mm Vulcan Cannons, top pursuit speed.
+- **VX-99 Nightstalker** (Stealth Attack Gunship): Balanced 5-blade stealth helicopter with M230-X 30mm rotary cannon.
+- **A-12 Titan Heavy** (Armored Assault Warship): Coaxial counter-rotating twin rotors, heavy hull armor (+45%), 40mm explosive autocannon, and 6-rocket salvos.
+- **X-09 Phantom** (Experimental Railgun Striker): Delta-wing stealth interceptor equipped with an EM-90 Plasma Railgun.
+
+## Combat Modes
+- **Sky Pursuit Chase**: Intercept fleeing SU-57 Phantom Ace Bandits weaving through skyscrapers and clouds before the escape countdown timer reaches zero.
+- **Wave Survival**: Solo hardcore combined-arms waves featuring Phantom Jets, Wasp Kamikaze Swarm Drones, KA-90 Vipers, SAM batteries, and Leviathan Boss waves.
+- **Boss Assault**: Solo showdown against a multi-phase Leviathan Sky Fortress dreadnought and its jet/drone escorts.
+- **Carrier Defense**: Launch from the CVN-78 supercarrier deck and intercept incoming air raiders.
+- **Free Roam Sky Arena**: Open-sky sandbox to test all 4 aircraft, weather storms, and building demolition.
+- **AI Auto-Play Mode (`[T]`)**: Smart tactical autopilot that can be toggled live anytime or launched from the website hero to watch autonomous high-speed dogfights, missile evasion, and skyscraper avoidance.
+
+## Links
+- Full AI/Technical Reference: /llms-full.txt
+- Sitemap: /sitemap.xml

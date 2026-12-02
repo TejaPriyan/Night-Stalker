@@ -1,0 +1,17 @@
+{
+  "name": "VX-99 Nightstalker — 3D Aerial Pursuit Combat",
+  "short_name": "VX-99 Nightstalker",
+  "description": "Free 3D WebGL aerial pursuit and stealth gunship combat game with 4 modified aircraft, AI Auto-Play, and 5 combat modes.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#040811",
+  "theme_color": "#00f0ff",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

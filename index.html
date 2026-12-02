@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VX-99 Nightstalker — Free 3D WebGL Aerial Pursuit &amp; Gunship Combat Game</title>
+    <meta
+      name="description"
+      content="Play VX-99 Nightstalker free in your browser. Fly 4 modified 3D combat aircraft—F-44 Razorwing VTOL Jet, VX-99 Stealth Gunship, A-12 Titan Heavy, and X-09 Plasma Railgun—at 400+ KM/H in Sky Pursuit Chase, Wave Survival, Boss Assault, and Carrier Defense."
+    />
+    <meta
+      name="keywords"
+      content="VX-99 Nightstalker, 3D helicopter combat game, browser flight game, WebGL jet pursuit game, Three.js aerial shooter, F-44 Razorwing, Sky Pursuit game, free online gunship simulator, React Three.js game"
+    />
+    <meta name="author" content="VX-99 Nightstalker Dev Team" />
+    <meta
+      name="robots"
+      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    />
+    <meta name="theme-color" content="#040811" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="canonical" href="https://tejapriyan.github.io/Night-Stalker/" />
+
+    <!-- Icons & PWA Manifest -->
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
+    <link rel="manifest" href="%BASE_URL%site.webmanifest" />
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="VX-99 Nightstalker" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:url" content="https://tejapriyan.github.io/Night-Stalker/" />
+    <meta
+      property="og:title"
+      content="VX-99 Nightstalker — Free 3D WebGL Aerial Pursuit &amp; Gunship Combat"
+    />
+    <meta
+      property="og:description"
+      content="Soar through skyscrapers and clouds at 400+ KM/H in 4 modified 3D aircraft. Hunt fleeing SU-57 Phantom Jets, pull Barrel Rolls, unleash EMP Shockwaves, and defeat Leviathan Sky Fortresses directly in your browser."
+    />
+    <meta property="og:image" content="https://tejapriyan.github.io/Night-Stalker/og-image.svg" />
+    <meta
+      property="og:image:alt"
+      content="VX-99 Nightstalker 3D stealth combat aircraft and tactical HUD preview"
+    />
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="VX-99 Nightstalker — Free 3D WebGL Aerial Pursuit Game"
+    />
+    <meta
+      name="twitter:description"
+      content="Instant-play 3D browser aerial combat with 4 modified aircraft, Sky Pursuit Chase mode, EMP Shockwaves, Barrel Rolls, and Web Audio synthesis."
+    />
+    <meta name="twitter:image" content="https://tejapriyan.github.io/Night-Stalker/og-image.svg" />
+
+    <!-- GEO / AI Discovery Link -->
+    <link rel="alternate" type="text/plain" title="LLMs Brief" href="%BASE_URL%llms.txt" />
+
+    <!-- Performance Preconnect for Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800;900&family=Rajdhani:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- SEO + AEO + GEO Structured Data (VideoGame, WebApplication, FAQPage, HowTo) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "VideoGame",
+            "@id": "#videogame",
+            "name": "VX-99 Nightstalker",
+            "alternateName": "VX-99 Nightstalker Tactical Aerial Pursuit",
+            "description": "A free, instant-play 3D WebGL aerial pursuit and stealth gunship combat game featuring 4 playable modified aircraft, 6 stealth liveries, 5 combat modes including Sky Pursuit Chase, volumetric clouds, predictive lead targeting, EMP shockwaves, and procedural Web Audio.",
+            "genre": ["Action", "Flight Combat", "Arcade Shooter", "Aerial Pursuit"],
+            "gamePlatform": ["Web Browser", "WebGL", "Desktop Web"],
+            "applicationCategory": "Game",
+            "operatingSystem": "Windows, macOS, Linux, ChromeOS (Modern WebGL Browser)",
+            "playMode": "SinglePlayer",
+            "numberOfPlayers": {
+              "@type": "QuantitativeValue",
+              "minValue": 1,
+              "maxValue": 1
+            },
+            "inLanguage": "en",
+            "isAccessibleForFree": true,
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD",
+              "availability": "https://schema.org/InStock"
+            },
+            "featureList": [
+              "4 playable modified 3D aircraft: F-44 Razorwing, VX-99 Nightstalker, A-12 Titan Heavy, X-09 Phantom Railgun",
+              "5 combat modes: Sky Pursuit Chase, Wave Survival, Boss Assault, Carrier Defense, Free Roam Sky Arena",
+              "6 live procedural PBR stealth liveries",
+              "High-altitude 1500m airspace with volumetric clouds, destructible skyscrapers, and aerial boost rings",
+              "Nitro Afterburners, 360-degree Barrel-Roll evade dash, and EMP Shockwave defense",
+              "Procedural Web Audio sound engine and 138 BPM combat synth soundtrack"
+            ]
+          },
+          {
+            "@type": "WebApplication",
+            "@id": "#webapp",
+            "name": "VX-99 Nightstalker Web Game",
+            "applicationCategory": "GameApplication",
+            "browserRequirements": "Requires JavaScript, WebGL, and Web Audio API",
+            "operatingSystem": "All",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "#faqpage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What is VX-99 Nightstalker and how do I play it?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "VX-99 Nightstalker is a free, instant-play 3D WebGL aerial combat and high-speed pursuit browser game built with React and Three.js. Visit the website, choose one of four modified aircraft and six stealth liveries in the live 3D Hangar, and click PLAY NOW to launch directly into combat with no download or account required."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Which modified aircraft can I fly in the game?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "You can fly four uniquely modeled 3D aircraft: the F-44 Razorwing (forward-swept VTOL pursuit fighter with twin 25mm Vulcans), VX-99 Nightstalker (5-blade stealth attack gunship with 30mm rotary cannon), A-12 Titan Heavy (coaxial twin-rotor armored warship with 40mm cannon and 6-rocket salvos), and X-09 Phantom (delta-wing stealth striker armed with an EM-90 plasma railgun)."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What is Sky Pursuit Chase mode?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Sky Pursuit Chase is the flagship high-speed aerial chase mode. You soar up to 240 meters through skyscrapers and volumetric clouds at 400+ KM/H using Nitro Afterburners [SHIFT] and Aerial Sky Boost Rings to intercept fleeing SU-57 Phantom Ace Bandits before their escape countdown timer reaches zero."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What are the flight, weapons, and defensive controls?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "In Pursuit Arcade mode: use W/S to thrust or airbrake, A/D to strafe and bank, E/Q to climb or dive, SHIFT for Nitro Afterburner boost, Mouse to aim and turn, Hold Left Click for auto-fire primary weapons, Right Click for Hydra AoE rockets, SPACE for homing seeker missiles, F for IR thermal flares, X for a 360-degree Barrel-Roll evade dash, and Z for a 360-degree EMP shockwave blast."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How do I survive harder Veteran, Ace, and Nightmare difficulties?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Higher difficulties remove passive hull regeneration and deploy faster SU-57 Phantom Jets, Wasp Kamikaze Swarm Drones, and multi-phase Leviathan Sky Fortresses. Use the cyan Predictive Lead Diamond to hit fast jets, trigger Barrel Rolls [X] or Flares [F] when the RWR missile alarm sounds, discharge EMP [Z] against drone swarms, grab floating green Supply Orbs, or hover over the Helipad or CVN-78 Carrier Deck to repair and rearm."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Does VX-99 Nightstalker save my high scores and achievements?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Your all-time high score, best stage/wave, confirmed solo kills, unlocked combat medals, preferred aircraft, livery, and flight control settings are automatically saved locally in your browser via localStorage."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "HowTo",
+            "@id": "#howto",
+            "name": "How to Play VX-99 Nightstalker Sky Pursuit",
+            "description": "Launch and dominate high-speed solo 3D aerial pursuit missions in your browser.",
+            "step": [
+              {
+                "@type": "HowToStep",
+                "name": "Select your modified aircraft and livery",
+                "text": "Choose between the F-44 Razorwing, VX-99 Nightstalker, A-12 Titan Heavy, or X-09 Phantom in the interactive 3D Hangar."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Pick a mission and difficulty",
+                "text": "Select Sky Pursuit Chase, Wave Survival, Boss Assault, Carrier Defense, or Free Roam and click PLAY NOW."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Chase, lead your shots, and evade",
+                "text": "Hold SHIFT for Nitro Afterburner, aim at the cyan Lead Diamond to shred fleeing jets, and press X (Barrel Roll), F (Flares), or Z (EMP Blast) to defeat incoming missiles and drone swarms."
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <div style="padding: 32px; max-width: 720px; margin: 40px auto; color: #e6f4ff; font-family: sans-serif;">
+        <h1>VX-99 Nightstalker — 3D WebGL Aerial Pursuit &amp; Gunship Combat</h1>
+        <p>
+          VX-99 Nightstalker requires JavaScript and WebGL to run the 3D Hangar and combat engine.
+          Please enable JavaScript in your browser to pilot the F-44 Razorwing, VX-99 Nightstalker,
+          A-12 Titan Heavy, and X-09 Phantom Railgun Interceptor.
+        </p>
+      </div>
+    </noscript>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

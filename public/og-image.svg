@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#040811" />
+  <circle cx="920" cy="280" r="320" fill="#00f0ff" fill-opacity="0.09" />
+  <circle cx="240" cy="140" r="260" fill="#ff4d6d" fill-opacity="0.09" />
+  <rect x="44" y="44" width="1112" height="542" rx="22" stroke="#00f0ff" stroke-opacity="0.35" stroke-width="2" />
+  <text x="90" y="150" fill="#00f0ff" font-family="Orbitron, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="5">SOLO 3D WEBGL AERIAL PURSUIT</text>
+  <text x="90" y="255" fill="#ffffff" font-family="Orbitron, Arial, sans-serif" font-size="68" font-weight="900" letter-spacing="4">VX-99 NIGHTSTALKER</text>
+  <text x="90" y="328" fill="#00ff88" font-family="Orbitron, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="3">4 MODIFIED AIRCRAFT • SKY PURSUIT CHASE</text>
+  <text x="90" y="405" fill="#9bc2df" font-family="Rajdhani, Arial, sans-serif" font-size="28">F-44 Razorwing VTOL • VX-99 Gunship • A-12 Titan Heavy • X-09 Plasma Railgun</text>
+  <rect x="90" y="455" width="320" height="72" rx="12" fill="url(#btn)" />
+  <text x="148" y="502" fill="#031018" font-family="Orbitron, Arial, sans-serif" font-size="24" font-weight="900" letter-spacing="3">PLAY FREE NOW</text>
+  <path d="M950 170L1060 440L950 385L840 440L950 170Z" fill="url(#jet)" fill-opacity="0.92" />
+  <circle cx="950" cy="315" r="145" stroke="#00f0ff" stroke-opacity="0.32" stroke-width="2" stroke-dasharray="10 10" />
+  <defs>
+    <linearGradient id="btn" x1="90" y1="455" x2="410" y2="527" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00e5ff" />
+      <stop offset="1" stop-color="#00ff99" />
+    </linearGradient>
+    <linearGradient id="jet" x1="840" y1="170" x2="1060" y2="440" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00f0ff" />
+      <stop offset="1" stop-color="#ff4d6d" />
+    </linearGradient>
+  </defs>
+</svg>
